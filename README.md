@@ -69,79 +69,79 @@ The global in-memory database market is estimated at **$8.0B–$10.9B in 2026** 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Apache-2.0 ultra-fast open-source column-oriented OLAP database utilizing SIMD vectorization, runtime JIT compilation, and uncompressed/LZ4 RAM caches for real-time SQL analytics.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   MIT-licensed high-performance in-process analytical SQL database executing vectorized columnar queries directly in application RAM over Parquet, Arrow, and Iceberg datasets.
 
-- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   MIT-licensed multi-threaded Rust DataFrame and SQL query engine leveraging Apache Arrow in-memory arrays, SIMD vectorization, and lazy query plan optimization.
 
-- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   BSL-1.1 modern multi-threaded, shared-nothing in-memory datastore drop-in compatible with Redis/Memcached APIs delivering 25x higher throughput and 30% lower RAM overhead.
 
-- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   BSD-3-Clause Linux Foundation open-source in-memory key-value and data-structure store engineered for sub-millisecond query caching, pub/sub, and multi-threaded I/O.
 
-- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   PostgreSQL extension for time-series, events, and real-time analytics featuring hypertables, columnar compression, and continuous aggregates.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Apache-2.0 semantic layer and in-memory/Cube Store pre-aggregation accelerator caching rolled-up analytical tables in Apache Arrow/Parquet for sub-second BI dashboard queries.
 
-- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   Apache-2.0 high-throughput time-series SQL database utilizing SIMD instructions, memory-mapped storage, and zero-GC Java/C++ ingestion.
 
-- **[Apache Arrow (`apache/arrow`)](https://github.com/apache/arrow)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
+- **[Apache Arrow (`apache/arrow`)](https://github.com/apache/arrow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
   Language-independent in-memory columnar format and Arrow Flight SQL high-speed wire protocol eliminating serialization overhead between query engines.
 
-- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
+- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** [![GitHub_Stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
   Apache-2.0 distributed SQL query engine for running interactive analytic queries against data sources of all sizes, with native C++ (Prestissimo/Velox) acceleration.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Apache-2.0 high-concurrency MPP real-time analytical database engineered with a vectorized execution engine, pipeline execution model, and inverted indexes for sub-second BI.
 
-- **[Apache Druid (`apache/druid`)](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid (`apache/druid`)](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   Apache-2.0 real-time analytics database designed for fast slice-and-dice queries on streaming and historical event data using memory-mapped columnar segments and bitmap indexes.
 
-- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Apache-2.0 fast distributed SQL query engine for big data analytics across heterogeneous data lakes, warehouses, and in-memory connectors.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Apache-2.0 next-generation sub-second MPP analytical database featuring a native C++ SIMD vectorized engine, intelligent materialized views, and in-memory/NVMe caching over Apache Iceberg and Delta Lake.
 
-- **[Garnet (`microsoft/garnet`)](https://github.com/microsoft/garnet)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
+- **[Garnet (`microsoft/garnet`)](https://github.com/microsoft/garnet)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
   MIT-licensed remote cache-store from Microsoft Research built on Tsavorite offering sub-millisecond in-memory throughput and tiered storage.
 
-- **[NVIDIA RAPIDS cuDF (`rapidsai/cudf`)](https://github.com/rapidsai/cudf)** [![GitHub stars](https://img.shields.io/github/stars/rapidsai/cudf?style=social&color=white)](https://github.com/rapidsai/cudf/stargazers)  
+- **[NVIDIA RAPIDS cuDF (`rapidsai/cudf`)](https://github.com/rapidsai/cudf)** [![GitHub_Stars](https://img.shields.io/github/stars/rapidsai/cudf?style=social&color=white)](https://github.com/rapidsai/cudf/stargazers)  
   Apache-2.0 GPU-accelerated DataFrame and SQL execution library keeping Apache Arrow columnar tables in high-bandwidth GPU HBM memory for massive parallel query speedups.
 
-- **[Apache DataFusion (`apache/datafusion`)](https://github.com/apache/datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
+- **[Apache DataFusion (`apache/datafusion`)](https://github.com/apache/datafusion)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
   Apache-2.0 extensible, ultra-fast vectorized query execution framework written in Rust on Apache Arrow in-memory columnar buffers.
 
-- **[Alluxio (`Alluxio/alluxio`)](https://github.com/Alluxio/alluxio)** [![GitHub stars](https://img.shields.io/github/stars/Alluxio/alluxio?style=social&color=white)](https://github.com/Alluxio/alluxio/stargazers)  
+- **[Alluxio (`Alluxio/alluxio`)](https://github.com/Alluxio/alluxio)** [![GitHub_Stars](https://img.shields.io/github/stars/Alluxio/alluxio?style=social&color=white)](https://github.com/Alluxio/alluxio/stargazers)  
   Apache-2.0 distributed in-memory/NVMe data orchestration cache sitting between S3/GCS data lakes and Trino/Spark/Presto compute clusters.
 
-- **[Hazelcast Platform (`hazelcast/hazelcast`)](https://github.com/hazelcast/hazelcast)** [![GitHub stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
+- **[Hazelcast Platform (`hazelcast/hazelcast`)](https://github.com/hazelcast/hazelcast)** [![GitHub_Stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
   Apache-2.0 distributed in-memory data grid and Jet stream-processing engine accelerating real-time SQL queries and low-latency microservices in RAM.
 
-- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   Apache-2.0 real-time distributed OLAP datastore created at LinkedIn delivering ultra-low-latency user-facing analytics with star-tree pre-aggregated indexes and memory-mapped segments.
 
-- **[Meta Velox (`facebookincubator/velox`)](https://github.com/facebookincubator/velox)** [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
+- **[Meta Velox (`facebookincubator/velox`)](https://github.com/facebookincubator/velox)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
   Apache-2.0 C++ unified vectorized database acceleration library optimizing memory layouts, SIMD expression evaluation, and operators for Presto, Spark, and PyTorch.
 
-- **[HeavyDB (`heavyai/heavydb`)](https://github.com/heavyai/heavydb)** [![GitHub stars](https://img.shields.io/github/stars/heavyai/heavydb?style=social&color=white)](https://github.com/heavyai/heavydb/stargazers)  
+- **[HeavyDB (`heavyai/heavydb`)](https://github.com/heavyai/heavydb)** [![GitHub_Stars](https://img.shields.io/github/stars/heavyai/heavydb?style=social&color=white)](https://github.com/heavyai/heavydb/stargazers)  
   Apache-2.0 open-source GPU- and CPU-accelerated in-memory SQL analytics and visual query engine compiling SQL via LLVM for interactive geospatial and billion-row exploration.
 
-- **[ChDB (`chdb-io/chdb`)](https://github.com/chdb-io/chdb)** [![GitHub stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
+- **[ChDB (`chdb-io/chdb`)](https://github.com/chdb-io/chdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
   Apache-2.0 in-process ClickHouse engine embedded inside Python executing zero-copy vectorized queries directly over Pandas/Arrow memory.
 
-- **[Apache Gluten (`apache/incubator-gluten`)](https://github.com/apache/incubator-gluten)** [![GitHub stars](https://img.shields.io/github/stars/apache/incubator-gluten?style=social&color=white)](https://github.com/apache/incubator-gluten/stargazers)  
+- **[Apache Gluten (`apache/incubator-gluten`)](https://github.com/apache/incubator-gluten)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/incubator-gluten?style=social&color=white)](https://github.com/apache/incubator-gluten/stargazers)  
   Apache-2.0 middle-layer plugin offloading Apache Spark SQL execution plans directly to native C++ vectorized engines (Velox and ClickHouse) for Photon-class acceleration.
 
-- **[Apache Ignite (`apache/ignite-3`)](https://github.com/apache/ignite-3)** [![GitHub stars](https://img.shields.io/github/stars/apache/ignite-3?style=social&color=white)](https://github.com/apache/ignite-3/stargazers)  
+- **[Apache Ignite (`apache/ignite-3`)](https://github.com/apache/ignite-3)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ignite-3?style=social&color=white)](https://github.com/apache/ignite-3/stargazers)  
   Apache-2.0 distributed memory-centric database and compute grid providing ACID SQL transactions, colocated compute, and RAM-speed caching over existing RDBMS storage.
 
 ## 📈 Star History
